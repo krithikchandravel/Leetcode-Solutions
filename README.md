@@ -26,7 +26,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1075-project-employees-i](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1075-project-employees-i) |
 | [1484-group-sold-products-by-the-date](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
 | [1587-bank-account-summary-ii](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1587-bank-account-summary-ii) |
-| [1667-fix-names-in-a-table](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1667-fix-names-in-a-table) |
 | [1789-primary-department-for-each-employee](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1873-calculate-special-bonus) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
@@ -48,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0084-largest-rectangle-in-histogram](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0174-dungeon-game](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0189-rotate-array) |
@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0189-rotate-array) |
 ## Math
 |  |
