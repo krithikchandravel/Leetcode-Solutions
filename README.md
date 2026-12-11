@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1075-project-employees-i](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1075-project-employees-i) |
 | [1484-group-sold-products-by-the-date](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
 | [1587-bank-account-summary-ii](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1587-bank-account-summary-ii) |
+| [1667-fix-names-in-a-table](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1667-fix-names-in-a-table) |
 | [1789-primary-department-for-each-employee](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/1873-calculate-special-bonus) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
