@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0073-set-matrix-zeroes](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0174-dungeon-game](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0189-rotate-array) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0174-dungeon-game](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0174-dungeon-game) |
 | [0733-flood-fill](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/krithikchandravel/Leetcode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
